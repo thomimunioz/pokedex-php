@@ -1,0 +1,17 @@
+# Archivos de configuración sensibles
+mysql.php
+
+# Archivos de IDE (PhpStorm)
+.idea/
+
+# Carpetas de sistema, logs, temporales
+*.log
+*.tmp
+
+# Archivos de OS
+Thumbs.db
+.DS_Store
+
+# Carpetas
+css/
+ejercicios/
